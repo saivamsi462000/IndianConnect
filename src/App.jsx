@@ -12,7 +12,7 @@ import MatchModal from './components/modals/MatchModal';
 import PremiumCheckoutModal from './components/modals/PremiumCheckoutModal';
 import { navItems, posts, heroStats, conversations, datingProfiles } from './data/siteData';
 
-const logo = '/logo.png';
+const logo = 'DesiConnect.png';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
